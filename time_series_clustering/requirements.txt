@@ -1,0 +1,21 @@
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+seaborn
+tslearn
+sktime
+joblib
+typer[all]
+EOF > /workspace/project/stats/time_series_clustering/requirements.txt
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+seaborn
+tslearn
+sktime
+joblib
+typer[all]
