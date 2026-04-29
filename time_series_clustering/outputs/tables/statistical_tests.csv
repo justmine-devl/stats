@@ -1,0 +1,4 @@
+method1,method2,metric,statistic,p_value
+kmeans,agglomerative,silhouette,0.0,1.0
+kmeans,dtw_kmeans,silhouette,0.0,1.0
+agglomerative,dtw_kmeans,silhouette,0.0,1.0
